@@ -21,3 +21,12 @@ All designs should be verified by the DRC (Design Rule Checker) in the PCB layou
 * Minimum Drill Diameter = 8.00 mil.
 * Minimum Annular Ring = 5.00 mil.
 * Check the box "Use DRC values as the default for new layouts." (Now you won't have to set these ever again!)
+
+
+***
+# Checking your printed circuit board design against the DRC:
+## gEDA (PCB Designer):
+* Window
+* DRC Check
+* Maximize the new window (I have issues seeing the errors otherwise).
+* Press the Refresh button to update the list (it will not display when you first open it).
