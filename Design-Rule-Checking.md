@@ -1,4 +1,4 @@
-All designs should be verified by the DRC (Design Rule Checker) in the PCB layout utility before prototyping or sending for final manufacturing out of house.
+All designs should be verified by the DRC (Design Rule Checker) in the PCB layout utility before prototyping or sending for final manufacturing.
 
 # How to set DRC Configurations:
 ## gEDA:
