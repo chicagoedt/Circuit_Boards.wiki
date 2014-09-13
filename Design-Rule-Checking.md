@@ -30,3 +30,4 @@ All designs should be verified by the DRC (Design Rule Checker) in the PCB layou
 * DRC Check
 * Maximize the new window (I have issues seeing the errors otherwise).
 * Press the Refresh button to update the list (it will not display when you first open it).
+* Double clicking the error will place your mouse at the location on the board that it corresponds to.
