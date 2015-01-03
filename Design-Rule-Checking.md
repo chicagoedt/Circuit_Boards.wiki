@@ -20,7 +20,7 @@ All designs should be verified by the DRC (Design Rule Checker) in the PCB layou
 * Minimum Silk Width = 5.00 mil.
 * Minimum Drill Diameter = 8.00 mil.
 * Minimum Annular Ring = 5.00 mil.
-* Check the box "Use DRC values as the default for new layouts." (Now you won't have to set these ever again!)
+* Check the box "Use DRC values as the default for new layouts." (Now you won't have to set these ever again!) <- NOTE: This does not appear to work when creating a new layout from schematic.
 
 
 ***
