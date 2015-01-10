@@ -29,6 +29,7 @@ All designs should be verified by the DRC (Design Rule Checker) in the PCB layou
 * Minimum Silk Width = 10.00 mil.
 * Minimum Drill Diameter = 10.00 mil.
 * Minimum Annular Ring = 10.00 mil.
+* These values are subject to change, currently these are the PCB Designer default values and have not been tested in shop. These values are speculated to be within our capabilities (01/10/2015).
 
 ***
 # Checking your printed circuit board design against the DRC:
