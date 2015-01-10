@@ -22,6 +22,13 @@ All designs should be verified by the DRC (Design Rule Checker) in the PCB layou
 * Minimum Annular Ring = 5.00 mil.
 * Check the box "Use DRC values as the default for new layouts." (Now you won't have to set these ever again!) <- NOTE: This does not appear to work when creating a new layout from schematic.
 
+## In-shop Prototyping
+* Minimum Copper Spacing = 10.00 mil.
+* Minimum Copper Width = 10.00 mil.
+* Minimum Touching Copper Overlap = 10.00 mil (This was not specified on their website).
+* Minimum Silk Width = 10.00 mil.
+* Minimum Drill Diameter = 10.00 mil.
+* Minimum Annular Ring = 10.00 mil.
 
 ***
 # Checking your printed circuit board design against the DRC:
