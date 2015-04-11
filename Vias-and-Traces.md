@@ -1,8 +1,8 @@
 # Vias
 
 ***
-* Via Ring Size = Via total diameter. (Inner Diameter)
-* Via Hole Size = Via hole diameter.  (Outer Diameter)
+* Via Ring Size = Via total diameter. (Outer Diameter)
+* Via Hole Size = Via hole diameter.  (Inner Diameter)
 
 # Traces
 
