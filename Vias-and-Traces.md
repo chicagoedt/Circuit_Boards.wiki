@@ -15,4 +15,10 @@
 * 4. Your via has now become a drill hole, the surrounding copper has now been removed.
 * 5. (Optional) To convert a drill hole back into a via press Ctrl + h again.
 
+# How to create Thermal Vias:
+## Referenced from the gEDA PCB Designer Manual page 73.
+* 1. Select the via you wish to convert to a thermal via.
+* 2. Type in the following, ":SetFlag(Selected,thermal)".
+* 3. (Optional) To undo a thermal via use the command, ":ClrFlag(SelectedVias,thermal)".
+
 ***
