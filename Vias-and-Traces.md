@@ -29,3 +29,10 @@
 * 1. Hover your mouse over the pin/pad you wish to modify.
 * 2. Press the "q" key.
 * 3. To change the pin/pad back to its original configuration press "q" again.
+
+# How to create octagonal Vias:
+## Referenced from the gEDA PCB Designer Manual page 67.
+***
+* 1. Hover your mouse over the via you wish to modify.
+* 2. Press CTRL + o 
+* 3. To change the via back to a circular shape press CTRL + o again.
