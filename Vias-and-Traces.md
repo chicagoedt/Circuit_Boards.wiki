@@ -22,3 +22,10 @@
 * 1. Select the via you wish to convert to a thermal via.
 * 2. Type in the following, ":SetFlag(Selected,thermal)".
 * 3. (Optional) To undo a thermal via use the command, ":ClrFlag(SelectedVias,thermal)".
+
+# How to create square or rounded pins/pads:
+## Referenced from the gEDA PCB Designer Manual page 32.
+***
+* 1. Hover your mouse over the pin/pad you wish to modify.
+* 2. Press the "q" key.
+* 3. To change the pin/pad back to its original configuration press "q" again.
